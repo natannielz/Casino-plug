@@ -1,0 +1,19 @@
+name: CasinoSlots
+version: '1.0'
+main: com.casino.casinoslots.CasinoSlots
+api-version: '1.21'
+description: Casino slot machine gambling plugin
+depend: [Vault]
+
+commands:
+  slots:
+    description: Open the slot machine or reload config
+    usage: /<command> [reload]
+
+permissions:
+  casinoslots.use:
+    description: Allows using the /slots command
+    default: true
+  casinoslots.admin:
+    description: Allows reloading the plugin config
+    default: op

@@ -1,0 +1,64 @@
+# ============================================
+#         CasinoSlots Configuration
+# ============================================
+
+# The default bet amount when opening the GUI
+default-bet: 100.0
+
+# Multipliers players can click to scale their bet
+# e.g., with default-bet 100 and multiplier 5, the bet becomes 500
+allowed-bet-multipliers:
+  - 1
+  - 5
+  - 10
+
+# GUI appearance
+gui:
+  # Background filler material for the slot machine frame
+  background: GRAY_STAINED_GLASS_PANE
+  # Reel placeholder before spinning
+  reel-placeholder: BLACK_STAINED_GLASS_PANE
+
+# Slot symbols used on the reels (for spinning animation visuals)
+symbols:
+  - IRON_INGOT
+  - GOLD_INGOT
+  - EMERALD
+  - NETHER_STAR
+  - DIAMOND
+  - REDSTONE
+  - LAPIS_LAZULI
+  - COAL
+
+# Outcome configuration
+# Each outcome has: weight range (1-1000), the display item, payout multiplier
+outcomes:
+  lose:
+    range-start: 1
+    range-end: 550
+    multiplier: 0.0
+    display-name: "No Win"
+  small-win:
+    range-start: 551
+    range-end: 800
+    item: IRON_INGOT
+    multiplier: 2.0
+    display-name: "Small Win"
+  medium-win:
+    range-start: 801
+    range-end: 920
+    item: GOLD_INGOT
+    multiplier: 3.0
+    display-name: "Medium Win"
+  big-win:
+    range-start: 921
+    range-end: 990
+    item: EMERALD
+    multiplier: 10.0
+    display-name: "Big Win"
+  jackpot:
+    range-start: 991
+    range-end: 1000
+    item: NETHER_STAR
+    multiplier: 50.0
+    display-name: "Jackpot"
